@@ -4,7 +4,7 @@ Fly over all of Berlin with Akoo, a grey parrot: 37 places with their stories, 9
 
 Play: https://kasamens.github.io/berlin-zeitflug-today/
 
-Best on a computer. The first visit downloads about 60 MB. The older website version with six different years is at https://kasamens.github.io/berlin-zeitflug/
+Best on a computer. The first visit downloads about 32 MB. The older website version with six different years is at https://kasamens.github.io/berlin-zeitflug/
 
 This is the exported game. The timetable, tunnel depths, many building heights and roofs, cars and people are invented. The German texts have not been checked by a native speaker.
 
